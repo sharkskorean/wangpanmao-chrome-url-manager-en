@@ -63,6 +63,13 @@ Both links point to the same package in the Chinese repository:
 
 No network calls, no analytics, no uploads. Your URL library stays in local browser storage. Full text: [PRIVACY.md](PRIVACY.md).
 
+## What's new
+
+- **v1.4.0** — bilingual UI that follows your browser language (one package, no setting)
+- **v1.3.1** — selection clears after opening; already-open URLs are focused instead of opened twice
+- **v1.3.0** — Import: paste a messy blob, only the URLs are kept
+- Full changelog: [Chinese repository](https://github.com/sharkskorean/wangpanmao-chrome-url-manager#更新日志)
+
 ## More
 
 - Full Chinese documentation, changelog and source: [Chinese repository](https://github.com/sharkskorean/wangpanmao-chrome-url-manager)

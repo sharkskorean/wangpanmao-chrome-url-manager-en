@@ -4,9 +4,9 @@
 >
 > 👉 **中文版仓库（源码 / 下载 / 更新都在这里）**: [sharkskorean/wangpanmao-chrome-url-manager](https://github.com/sharkskorean/wangpanmao-chrome-url-manager)
 
-A **Chrome extension** that copies every tab URL in the current window with one click, opens a list of URLs in bulk, and doubles as a **URL bookmark manager** — save links into categories and open them when you need them. It replaces the classic `Copy All URLs` + `Bulk URL Opener` pair with a single Manifest V3 extension.
+A **Chrome extension** that copies every tab URL in the current window with one click, opens a list of URLs in bulk, and doubles as a **URL bookmark manager** — save links into categories and open them when you need them. It replaces the classic `Copy All URLs` + `Bulk URL Opener` pair with a single Manifest V3 extension. **The UI is bilingual (Chinese + English) and switches automatically to your browser language.**
 
-![Copy tab](https://raw.githubusercontent.com/sharkskorean/wangpanmao-chrome-url-manager/main/screenshots/popup-copy.png)
+![Copy tab](screenshots/popup-copy.png)
 
 ## Download
 
@@ -17,9 +17,9 @@ Both links point to the same package in the Chinese repository:
 | **中文下载地址** (Chinese download) | [Releases · wangpanmao-chrome-url-manager](https://github.com/sharkskorean/wangpanmao-chrome-url-manager/releases/latest) |
 | **English download** | [Releases · wangpanmao-chrome-url-manager](https://github.com/sharkskorean/wangpanmao-chrome-url-manager/releases/latest) |
 
-- Latest version: **v1.3.1**
-- Package: `wangpanmao-url-manager_v1.3.1.zip` (unzip → load unpacked)
-- **Note:** the popup UI is currently in Chinese only. An English UI is not built yet — the English description is here so people searching in English can find the tool.
+- Latest version: **v1.4.0**
+- Package: `wangpanmao-url-manager_v1.4.0.zip` (unzip → load unpacked)
+- **Language:** the popup, the extension name/description and the right-click menu follow your browser language — English browsers get an English UI, Chinese browsers get a Chinese UI, no setting needed. The screenshots below are the English UI.
 
 ## What it does
 
@@ -29,10 +29,14 @@ Both links point to the same package in the Chinese repository:
   - **After opening a URL**: *Keep* (default, only mark it) or *Remove from library*.
   - **Duplicate check**: URLs already open in the current window are focused instead of opened again.
   - **Import**: paste a big messy blob and only the URLs are extracted — inline text becomes the title, share-code noise is trimmed, duplicates merged, lines without a URL ignored.
-- Right-click any page → **Save to URL library**.
+- Right-click any page → **Save to the URL library**.
 - Everything is stored locally in `chrome.storage.local`; nothing is uploaded anywhere.
 
-![URL library](https://raw.githubusercontent.com/sharkskorean/wangpanmao-chrome-url-manager/main/screenshots/popup-library.png)
+![URL library](screenshots/popup-library.png)
+
+![Bulk open](screenshots/popup-open.png)
+
+![Import](screenshots/popup-import.png)
 
 ## Install (load unpacked)
 
@@ -40,7 +44,7 @@ Both links point to the same package in the Chinese repository:
 2. Open Chrome → `chrome://extensions`
 3. Turn on **Developer mode** (top right)
 4. Click **Load unpacked** and select the unzipped folder (it contains `manifest.json`)
-5. Pin **网盘猫URL批量管理** from the puzzle menu
+5. Pin **Wangpanmao URL Batch Manager** from the puzzle menu (shown as 网盘猫URL批量管理 on Chinese browsers)
 
 > To update, replace the folder contents and hit **Reload** on the extension card.
 

@@ -17,15 +17,15 @@ Both links point to the same package in the Chinese repository:
 | **中文下载地址** (Chinese download) | [Releases · wangpanmao-chrome-url-manager](https://github.com/sharkskorean/wangpanmao-chrome-url-manager/releases/latest) |
 | **English download** | [Releases · wangpanmao-chrome-url-manager](https://github.com/sharkskorean/wangpanmao-chrome-url-manager/releases/latest) |
 
-- Latest version: **v1.4.0**
-- Package: `wangpanmao-url-manager_v1.4.0.zip` (unzip → load unpacked)
+- Latest version: **v1.5.0**
+- Package: `wangpanmao-url-manager_v1.5.0.zip` (unzip → load unpacked)
 - **Language:** the popup, the extension name/description and the right-click menu follow your browser language — English browsers get an English UI, Chinese browsers get a Chinese UI, no setting needed. The screenshots below are the English UI.
 
 ## What it does
 
 - **Copy URLs** — list every tab in the current window (title + URL), copy them in one click, one per line. Default output is URLs only; optional `Title - URL`, Markdown, JSON or a custom template (`{title}` `{url}` `{index}`). Shortcut `Alt + C`.
 - **Bulk open** — paste a pile of URLs (extra titles or notes are fine, URLs are detected automatically) and open them all as tabs, with an optional delay. Accepts `http(s)://`, `www.` prefixes and bare domains. Shortcut `Alt + V`.
-- **URL library / bookmark manager** — categorize saved links (Wallpapers / Marketplace / Social / Unsorted, plus your own categories), search them, click to open one or tick several and open in bulk. Opened items are marked with a green bar and an "Opened 10:08" badge.
+- **URL library / bookmark manager** — ships with a ready-made **Wallpapers** category holding 10 curated sites (English sites on English browsers), so there is something to click right after install. Categorize saved links (Wallpapers / Marketplace / Social / Unsorted, plus your own categories), search them, click to open one or tick several and open in bulk. Opened items are marked with a green bar and an "Opened 10:08" badge.
   - **After opening a URL**: *Keep* (default, only mark it) or *Remove from library*.
   - **Duplicate check**: URLs already open in the current window are focused instead of opened again.
   - **Import**: paste a big messy blob and only the URLs are extracted — inline text becomes the title, share-code noise is trimmed, duplicates merged, lines without a URL ignored.
@@ -65,6 +65,7 @@ No network calls, no analytics, no uploads. Your URL library stays in local brow
 
 ## What's new
 
+- **v1.5.0** — ships with a ready-made **Wallpapers** category of 10 curated sites (English sites on English browsers, Chinese sites on Chinese browsers)
 - **v1.4.0** — bilingual UI that follows your browser language (one package, no setting)
 - **v1.3.1** — selection clears after opening; already-open URLs are focused instead of opened twice
 - **v1.3.0** — Import: paste a messy blob, only the URLs are kept

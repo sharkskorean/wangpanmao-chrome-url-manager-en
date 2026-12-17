@@ -17,8 +17,8 @@ Both links point to the same package in the Chinese repository:
 | **中文下载地址** (Chinese download) | [Releases · wangpanmao-chrome-url-manager](https://github.com/sharkskorean/wangpanmao-chrome-url-manager/releases/latest) |
 | **English download** | [Releases · wangpanmao-chrome-url-manager](https://github.com/sharkskorean/wangpanmao-chrome-url-manager/releases/latest) |
 
-- Latest version: **v1.5.1**
-- Package: `wangpanmao-url-manager_v1.5.1.zip` (unzip → load unpacked)
+- Latest version: **v1.5.2**
+- Package: `wangpanmao-url-manager_v1.5.2.zip` (unzip → load unpacked)
 - **Language:** the popup, the extension name/description and the right-click menu follow your browser language — English browsers get an English UI, Chinese browsers get a Chinese UI, no setting needed. The screenshots below are the English UI.
 
 ## What it does
@@ -65,6 +65,7 @@ No network calls, no analytics, no uploads. Your URL library stays in local brow
 
 ## What's new
 
+- **v1.5.2** — presets point at real pages of our wallpaper site (home + latest 9), banner copy no longer undersells the site
 - **v1.5.1** — opens a welcome page on first install (what's new + our sites), preset library now points at our own wallpaper site only
 - **v1.5.0** — ships with a ready-made **Wallpapers** category of 10 curated sites (our own wallpaper site's pages)
 - **v1.4.0** — bilingual UI that follows your browser language (one package, no setting)
